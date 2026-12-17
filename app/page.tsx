@@ -41,7 +41,7 @@ function ContactForm(){
   </form>;
 }
 const jobs=[
-{company:'ADERANT',title:'Senior Software Engineer',date:'August 2025 – Present',duration:'1 yr 3 mos',meta:'Full-time',location:'',bullets:[
+{company:'ADERANT',title:'Senior Software Engineer',date:'August 2025 – October 2026',duration:'1 yr 3 mos',meta:'Full-time',location:'',bullets:[
 'Designed and developed **enterprise software** components, addressing architectural complexity through **modular design** and reusable engineering patterns.',
 'Investigated application bottlenecks and complex defects, applying **root-cause analysis** and targeted improvements to strengthen responsiveness and reliability.',
 'Improved engineering workflows through **automation**, developer tooling, and **AI-assisted** practices while contributing to technical reviews and architectural decisions.'
